@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-12-20T02:17:01.584Z",
+  "totalScenarios": 13,
+  "totalErrors": 2,
+  "items": [
+    {
+      "id": "01-today-runs",
+      "title": "Today's Runs & Leonida HUD",
+      "category": "Core Workspace",
+      "caption": "GTA 6 / Vice City inspired mission tracker featuring Wanted Star priorities, subtasks, contact appreciation badges, Player Profile card, and a live corner GPS Radar widget.",
+      "hero": true,
+      "file": "docs/showcase/01-today-runs.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "02-mission-passed-hud",
+      "title": "Mission Passed & Phase-Up HUD",
+      "category": "Gamification & HUD",
+      "caption": "Completing a mission for The Boss triggers the iconic \"MISSION PASSED! / RESPECT +\" banner and the \"THE BOSS WILL APPRECIATE THIS. • PHASE UP!\" HUD toast as they advance from 1/4 Street Thug to 2/4 Made Associate.",
+      "hero": false,
+      "file": "docs/showcase/02-mission-passed-hud.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "03-tactical-map",
+      "title": "Tactical Neon-Noir Map & GPS Route",
+      "category": "Location & Routing",
+      "caption": "Full-screen Leaflet map styled in Vice City neon-noir using free OpenStreetMap tiles (zero API keys), pulsing numbered mission blips, neon magenta GPS waypoint route line with live km/mi distance, and interactive Mission Briefing popups.",
+      "hero": false,
+      "file": "docs/showcase/03-tactical-map.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "04-crew-dossiers",
+      "title": "Crew Dossiers & 4-Phase Relationships",
+      "category": "Gamification & HUD",
+      "caption": "Painted GTA 6 character dossiers with category-specific 4-phase progression bars (Romantic: Running on Empty → Hot Together; Corporate: Street Thug → Kingpin), custom phase icons, and expandable 4-phase roadmaps.",
+      "hero": false,
+      "file": "docs/showcase/04-crew-dossiers.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "05-avatar-studio",
+      "title": "GTA 6 Character & Avatar Studio",
+      "category": "Customization",
+      "caption": "Customize yourself or any crew member using 8 pre-generated GTA 6 painted key-art portraits, custom photo uploads with a GTA 6 Sunset Art Filter, 5 Leonida backdrops, and neon frame accents.",
+      "hero": false,
+      "file": "docs/showcase/05-avatar-studio.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "06-new-mission-modal",
+      "title": "New Mission Contract & Mini-Map Picker",
+      "category": "Core Workspace",
+      "caption": "Quick-add modal (press Q anywhere) with interactive Wanted Star priority picker, \"Who will appreciate this?\" crew portraits, mission objectives checklist, and an embedded neon-noir map for pinning locations.",
+      "hero": false,
+      "file": "docs/showcase/06-new-mission-modal.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "07-recruit-contact",
+      "title": "Recruit Crew & Relation Categories",
+      "category": "Gamification & HUD",
+      "caption": "Add real-life people (Partner, Manager, Crew, Family) and choose their Relation Category to preview their unique 4-phase progression ladder and pick a GTA 6 portrait.",
+      "hero": false,
+      "file": "docs/showcase/07-recruit-contact.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "08-safehouse-settings",
+      "title": "Safehouse Settings & SQLite Engine",
+      "category": "Persistence & Audio",
+      "caption": "Durable local SQLite persistence (node:sqlite WAL mode) with live connection indicator, Web Audio 80s Vice-synth sound FX toggle, and one-click JSON export/import.",
+      "hero": false,
+      "file": "docs/showcase/08-safehouse-settings.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "09-negative-karma-hud",
+      "title": "Negative Karma & Transactional Undo",
+      "category": "Gamification & HUD",
+      "caption": "Abandoning an active mission linked to a contact triggers a crimson \"X WILL REMEMBER THAT.\" negative karma toast (-6 Trust) with an instant transactional Undo (Ctrl+Z) button.",
+      "hero": false,
+      "file": "docs/showcase/09-negative-karma-hud.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "10-heist-timer-hud",
+      "title": "Heist Focus Timer HUD (+10 Speed Bonus)",
+      "category": "Core Workspace",
+      "caption": "Launch a 25-minute Focus Heist from any mission card — a sleek floating GTA countdown HUD tracks progress and awards a +10 REP Speed Bonus when you finish on time.",
+      "hero": false,
+      "file": "docs/showcase/10-heist-timer-hud.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": [
+        "useVice must be used within ViceProvider",
+        "useVice must be used within ViceProvider"
+      ]
+    },
+    {
+      "id": "11-leonida-stats",
+      "title": "Leonida Stats, Streaks & MVP Bond",
+      "category": "Analytics & Streaks",
+      "caption": "Track consecutive daily mission streaks, 7-day neon Respect velocity, Heist Bonuses, your top MVP Crew bond, and an Operations breakdown.",
+      "hero": false,
+      "file": "docs/showcase/11-leonida-stats.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "12-character-screen",
+      "title": "Dedicated Character Screen, 4-Phase Stance & Local AI",
+      "category": "Gamification & HUD",
+      "caption": "Every crew member has a dedicated Safehouse Screen with a cinematic Duo Stage that visually transforms across Phases 1–4, editable Local AI Personality Bio (SmolLM2 Web Worker), live speech bubble, and an optional Admin Override sandbox.",
+      "hero": false,
+      "file": "docs/showcase/12-character-screen.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "id": "13-character-chat",
+      "title": "Interactive Burner Chat & Mission Proposals",
+      "category": "Gamification & HUD",
+      "caption": "Multi-turn in-character Safehouse chat persisted in SQLite with New Session / Retry controls and interactive Mission Proposal cards you can Accept straight onto your task board.",
+      "hero": false,
+      "file": "docs/showcase/13-character-chat.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
